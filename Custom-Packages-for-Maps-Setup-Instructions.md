@@ -1,13 +1,13 @@
 **Custom Packages for Maps Instructions**
 
-To setup a custom package you need the latest BeardLib version
+First step is to make a separate add.xml and rename it to something unique for example custom_insert_mapname.xml
 
-First step is to make a copy of a existing add.xml and rename it to something unique for example custom_insert_mapname.xml
+Second step is to add assets to the custom_insert_mapname.xml that can't be loaded by load from database 
 
-Second step is to add the custom package definition to your map or mod
+Third step is to add the custom package definition to your map
 For example
 
-Add this below the following
+Add this below the following the following section
 
 `<table name="name of custom map">`
 
@@ -15,7 +15,7 @@ Add this below the following
 <Package id="packages/custom_insert_mapname" file="custom_insert_mapname.xml"/>
 ```
 
-Third step is to add it to packages list for your custom level(s)
+Fourth step is to add it to packages list for your custom level(s)
 
 You can do this in BeardLib Editor by searching for example custom_insert_mapname in the load with packages option
 
