@@ -9,9 +9,9 @@ For example
 
 Add this below the following the following section
 
-`<table name="name of custom map">`
-
 ```xml
+<table name="name of custom map">
+
 <Package id="packages/custom_insert_mapname" file="custom_insert_mapname.xml"/>
 ```
 
